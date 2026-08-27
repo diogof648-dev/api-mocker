@@ -1,0 +1,30 @@
+[
+    {
+        "path": "/users",
+        "method": "get",
+        "response": {
+            "status": 200,
+            "body": [
+                {
+                    "id": "faker:ean8",
+                    "name": "faker:name",
+                    "email": "faker:email"
+                }
+            ]
+        },
+        "results": 10
+    },
+    {
+        "path": "/test",
+        "method": "get",
+        "response": {
+            "status": 200,
+            "body": [
+                {
+                    "name": "faker:name"
+                }
+            ]
+        },
+        "results": 1
+    }
+]
