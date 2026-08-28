@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [tool.fastapi]
-    entrypoint = "src.main:app"
+    entrypoint = "src.api-mocker.main:app"
 
 [dependency-groups]
 dev = [
